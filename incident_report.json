@@ -1,0 +1,67 @@
+{
+    "project": "AWS Threat Detection and Incident Response",
+    "generated_at": "2026-11-30T10:24:42.158267+00:00",
+    "total_alerts": 3,
+    "total_incidents": 3,
+    "alerts": [
+        {
+            "event": "ConsoleLogin",
+            "username": "unknown-user",
+            "source_ip": "198.51.100.25",
+            "event_time": "2026-11-30T10:00:00Z",
+            "severity": "MEDIUM",
+            "description": "Failed AWS console login attempt",
+            "recommendation": "Review authentication activity."
+        },
+        {
+            "event": "StopLogging",
+            "username": "unknown-user",
+            "source_ip": "198.51.100.25",
+            "event_time": "2026-11-30T10:05:00Z",
+            "severity": "HIGH",
+            "description": "CloudTrail logging was stopped",
+            "recommendation": "Investigate immediately and restore logging if necessary."
+        },
+        {
+            "event": "CreateAccessKey",
+            "username": "unknown-user",
+            "source_ip": "198.51.100.25",
+            "event_time": "2026-11-30T10:10:00Z",
+            "severity": "MEDIUM",
+            "description": "A new IAM access key was created",
+            "recommendation": "Verify whether the access key creation was authorized."
+        }
+    ],
+    "incidents": [
+        {
+            "event": "ConsoleLogin",
+            "username": "unknown-user",
+            "source_ip": "198.51.100.25",
+            "severity": "MEDIUM",
+            "priority": "MODERATE",
+            "description": "Failed AWS console login attempt",
+            "response_action": "Review the activity, verify the user's identity, and confirm whether the action was authorized.",
+            "status": "OPEN"
+        },
+        {
+            "event": "StopLogging",
+            "username": "unknown-user",
+            "source_ip": "198.51.100.25",
+            "severity": "HIGH",
+            "priority": "CRITICAL",
+            "description": "CloudTrail logging was stopped",
+            "response_action": "Investigate immediately, verify the activity, and restore CloudTrail logging if it was stopped.",
+            "status": "OPEN"
+        },
+        {
+            "event": "CreateAccessKey",
+            "username": "unknown-user",
+            "source_ip": "198.51.100.25",
+            "severity": "MEDIUM",
+            "priority": "MODERATE",
+            "description": "A new IAM access key was created",
+            "response_action": "Review the activity, verify the user's identity, and confirm whether the action was authorized.",
+            "status": "OPEN"
+        }
+    ]
+}

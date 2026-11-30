@@ -1,0 +1,21 @@
+[
+    {
+        "eventName": "ConsoleLogin",
+        "userName": "unknown-user",
+        "sourceIPAddress": "198.51.100.25",
+        "errorMessage": "Failed authentication",
+        "eventTime": "2026-11-30T10:00:00Z"
+    },
+    {
+        "eventName": "StopLogging",
+        "userName": "unknown-user",
+        "sourceIPAddress": "198.51.100.25",
+        "eventTime": "2026-11-30T10:05:00Z"
+    },
+    {
+        "eventName": "CreateAccessKey",
+        "userName": "unknown-user",
+        "sourceIPAddress": "198.51.100.25",
+        "eventTime": "2026-11-30T10:10:00Z"
+    }
+]
